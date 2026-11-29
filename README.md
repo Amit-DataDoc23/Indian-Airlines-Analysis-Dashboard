@@ -1,11 +1,12 @@
 # Indian Airlines Analysis Dashboard | Power BI
-
 ## Project Overview
 
 The **Indian Airlines Analysis Dashboard** is an interactive Power BI project designed to analyze airline performance, passenger activity, financial metrics, customer ratings, and airport-wise flight distribution.
 
 The dashboard provides an overview of five Indian airlines — Air India, Akasa Air, IndiGo, SpiceJet, and Star Air — through KPI cards, comparative charts, passenger trends, and airport-level analysis.
 
+## Dashboard Animated view
+![Dashboard Demo](https://github.com/Amit-DataDoc23/Indian-Airlines-Analysis-Dashboard/blob/6520bd4e7c956d26594438b2d812d901d033374d/Project%20Walkthrough.gif)
 It is organized into two analytical pages:
 
 - **Airline Performance Analysis**
