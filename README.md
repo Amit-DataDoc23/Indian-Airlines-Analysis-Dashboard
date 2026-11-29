@@ -25,7 +25,7 @@ This page provides an overview of airline performance through key performance in
 - Seat Capacity: 7M
 - Total Passengers: 6M
 - Fuel Efficiency: 2.66
-- Average Flight Duration: 182.24
+- Average Flight Duration: 182.24 Min
 - CO2 Per Passenger: 68.43
 
 **Visualizations & Analysis**
