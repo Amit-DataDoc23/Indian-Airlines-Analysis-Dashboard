@@ -26,7 +26,7 @@ This page provides an overview of airline performance through key performance in
 - Total Passengers: 6M
 - Fuel Efficiency: 2.66
 - Average Flight Duration: 182.24 Min
-- CO2 Per Passenger: 68.43
+- CO2 Per Passenger: 68.43 KG
 
 **Visualizations & Analysis**
 
